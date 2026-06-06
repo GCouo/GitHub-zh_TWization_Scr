@@ -6467,7 +6467,7 @@ I18N["zh-TW"]["settings/security_analysis"] = { // 設置 - 程式碼安全性�
         ...I18N["zh-TW"]["settings-menu"]["static"],
 
         // 程式碼安全性與分析 https://github.com/settings/security_analysis
-            "Security and analysis features help keep your repositories secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your repositories.": "安全和分析功能有助於確保您的儲存庫安全和更新。通過啟用這些功能，您授予我們對您的儲存庫執行只讀分析的權限。",
+            "Security and analysis features help keep your repositories secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your repositories.": "安全和分析功能有助於確保您的儲存庫安全和更新。通過啟用這些功能，您授予我們對您的儲存庫執行唯讀分析的權限。",
 
             "User": "用戶",
                 "Security and analysis features help keep you secure and updated, wherever you are.": "無論您身在何處，安全和分析功能都可以幫助您保持安全並及時更新。",
@@ -6667,8 +6667,8 @@ I18N["zh-TW"]["settings/installations"] = { // 設置 - 應用/安裝的 GitHub 
                 "write": "寫入",
                 "access to metadata": "元資料的權限",
                 "Review request": "審核請求",
-                "Access public information (read-only)": "訪問公開訊息（只讀）",
-                "Access user email addresses (read-only)": "訪問用戶電子電子郵件（只讀）",
+                "Access public information (read-only)": "訪問公開訊息（唯讀）",
+                "Access user email addresses (read-only)": "訪問用戶電子電子郵件（唯讀）",
                 "Read all user profile data": "讀取所有用戶個人資料資料",
                 "Create gists": "創建程式碼片段",
                 "Full control of private repositories": "完全控制私有儲存庫",
@@ -6679,9 +6679,9 @@ I18N["zh-TW"]["settings/installations"] = { // 設置 - 應用/安裝的 GitHub 
 
             "Repository access": "儲存庫訪問權限",
             "All repositories": "所有儲存庫",
-                "This applies to all current and future repositories owned by the resource owner. Also includes public repositories (read-only).": "這適用於資源所有者擁有的所有當前和未來的儲存庫。還包括公共儲存庫（只讀）。",
+                "This applies to all current and future repositories owned by the resource owner. Also includes public repositories (read-only).": "這適用於資源所有者擁有的所有當前和未來的儲存庫。還包括公共儲存庫（唯讀）。",
             "Only select repositories": "僅選定的儲存庫",
-                "Select at least one repository. Also includes public repositories (read-only).": "至少選擇一個儲存庫。還包括公共儲存庫（只讀）。",
+                "Select at least one repository. Also includes public repositories (read-only).": "至少選擇一個儲存庫。還包括公共儲存庫（唯讀）。",
                 // [/Selected (\d+) repositor(y|ies)./, "選擇了 $1 個儲存庫。"],
             "Select repositories": "選擇儲存庫",
             "Search for a repository": "搜尋儲存庫",
@@ -6711,7 +6711,7 @@ I18N["zh-TW"]["settings/installations"] = { // 設置 - 應用/安裝的 GitHub 
             "is requesting updated permissions": "創建）正在請求更新權限",
 
             "Read and write": "讀寫權限",
-            "Read-only": "只讀權限",
+            "Read-only": "唯讀權限",
             "Admin": "管理員權限",
             "access to": "針對",
             "New request": "新請求",
@@ -7093,7 +7093,7 @@ I18N["zh-TW"]["settings/apps"] = { // 設置 - 開發者設置/GitHub 應用
                 "Access:": "訪問權限：",
                 "Select an access level": "選擇訪問級別",
                 "No access": "禁止訪問",
-                "Read-only": "只讀",
+                "Read-only": "唯讀",
                 "Read and write": "讀寫",
                 "Admin": "管理員",
 
@@ -7529,7 +7529,7 @@ I18N["zh-TW"]["settings/apps"] = { // 設置 - 開發者設置/GitHub 應用
                 "Accept Terms": "接受條款",
 
             "To enable Copilot functionality, you must first accept the Marketplace Developer agreement": "要啟用 Copilot 功能，您必須首先接受市場開發者協議",
-            "To enable Copilot functionality, you must first grant your app permission to read Copilot Messages. To do so, navigate to Permissions & Events > Account Permissions > Read-only for Copilot Chat": "要啟用 Copilot 功能，必須先授予應用讀取 Copilot 消息的權限。為此，請導航至權限和事件 > 帳戶權限 > Copilot 聊天 - 只讀",
+            "To enable Copilot functionality, you must first grant your app permission to read Copilot Messages. To do so, navigate to Permissions & Events > Account Permissions > Read-only for Copilot Chat": "要啟用 Copilot 功能，必須先授予應用讀取 Copilot 消息的權限。為此，請導航至權限和事件 > 帳戶權限 > Copilot 聊天 - 唯讀",
 
         // 某個 GitHub 應用 - 安裝 https://github.com/settings/apps/<app-name>/installations
             // [/Install (.*)/, "安裝 $1"],
@@ -7749,12 +7749,12 @@ I18N["zh-TW"]["settings/personal-access-tokens"] = { // 設置 - 開發者設置
                 "Select the repositories this token can access. Personal access tokens can always read from all public repositories on GitHub.com": "選擇此令牌可以訪問的儲存庫。個人訪問令牌始終可以讀取 GitHub.com 上所有公共儲存庫中的內容。", // 更新模式下
 
                 "Public repositories": "公共儲存庫",
-                    "Read-only access to public repositories.": "對公共儲存庫的只讀訪問權限。",
+                    "Read-only access to public repositories.": "對公共儲存庫的唯讀訪問權限。",
                 "All repositories": "所有儲存庫",
-                    "This applies to all current and future repositories you own. Also includes public repositories (read-only).": "規則適用於您所有現有及未來儲存庫。同時包括公共儲存庫（只讀）。",
-                    "This applies to all current and future repositories that you can access in this organization. Also includes public repositories (read-only).": "此規則適用於您在此組織內可訪問的所有現有及未來儲存庫，同時包括公共儲存庫（只讀）。",
+                    "This applies to all current and future repositories you own. Also includes public repositories (read-only).": "規則適用於您所有現有及未來儲存庫。同時包括公共儲存庫（唯讀）。",
+                    "This applies to all current and future repositories that you can access in this organization. Also includes public repositories (read-only).": "此規則適用於您在此組織內可訪問的所有現有及未來儲存庫，同時包括公共儲存庫（唯讀）。",
                 "Only select repositories": "僅選定的儲存庫",
-                    "Select at least one repository. Max 50 repositories. Also includes public repositories (read-only).": "至少選擇一個儲存庫，最多可選擇 50 個儲存庫。同時包括公共儲存庫（只讀）。",
+                    "Select at least one repository. Max 50 repositories. Also includes public repositories (read-only).": "至少選擇一個儲存庫，最多可選擇 50 個儲存庫。同時包括公共儲存庫（唯讀）。",
                     "Select repositories": "選擇儲存庫",
                         // [/Selected (\d+) repositor(y|ies)./, "選定 #1 個儲存庫"],
                         "Select at least one repository.": "至少選擇一個儲存庫。",
@@ -7766,8 +7766,8 @@ I18N["zh-TW"]["settings/personal-access-tokens"] = { // 設置 - 開發者設置
 
                 "Access:": "訪問權限：",
                 "Read and write": "讀寫",
-                "Read-only": "只讀",
-                "Access: Read-only": "訪問權限: 只讀",
+                "Read-only": "唯讀",
+                "Access: Read-only": "訪問權限: 唯讀",
                     "Read access required to use other repository permissions.": "使用其他儲存庫權限需要讀取權限。",
                     "Read access required to use other repository permissions": "使用其他儲存庫權限需要讀取權限。",
 
@@ -8059,7 +8059,7 @@ I18N["zh-TW"]["settings/personal-access-tokens"] = { // 設置 - 開發者設置
                 "Access notifications": "訪問通知",
                 "Update ALL user data": " 更新所有用戶資料",
                 "Read ALL user profile data": "讀取所有用戶個人資料資料",
-                "Access user email addresses (read-only)": "訪問用戶電子信箱地址（只讀）",
+                "Access user email addresses (read-only)": "訪問用戶電子信箱地址（唯讀）",
                 "Follow and unfollow users": "追蹤和取消追蹤用戶",
                 "Delete repositories": "刪除儲存庫",
                 "Read and write team discussions": "讀寫團隊討論",
@@ -8172,7 +8172,7 @@ I18N["zh-TW"]["repository-public"] = { // 儲存庫 - 公共部分
             "Updated issue templates for this repository": "已為此儲存庫更新議題範本",
 
             // 存檔
-            "This repository has been archived by the owner. It is now read-only.": "此儲存庫已被所有者存檔。它現在是只讀的。",
+            "This repository has been archived by the owner. It is now read-only.": "此儲存庫已被所有者存檔。它現在是唯讀的。",
 
             "Appearance settings": "外觀設置", // 未登入時出現
                 "Increase contrast": "高對比度",
@@ -8496,7 +8496,7 @@ I18N["zh-TW"]["repository-public"] = { // 儲存庫 - 公共部分
         [/This repository was archived by the owner on (.+). It is now read-only./, (match, p1) => {
             const dateRegExp = I18N["zh-TW"]["public"]["time-regexp"];
             const translatedDate = dateRegExp.reduce((acc, [pattern, replacement]) => acc.replace(pattern, replacement), p1);
-            return `此儲存庫已由所有者於${translatedDate}存檔。它現在是只讀的。`;
+            return `此儲存庫已由所有者於${translatedDate}存檔。它現在是唯讀的。`;
         }],
         [/, and ([^ ]+)/, ", 和 $1"],
         [/reacted with (thumbs up|thumbs down|laugh|hooray|confused|heart|rocket|eyes) emoji/, function (all, reacted) {
@@ -12743,15 +12743,15 @@ I18N["zh-TW"]["repository/blob"] = { // 儲存庫 - 瀏覽程式碼
                 "This file contains bidirectional Unicode text that may be interpreted or compiled differently than what appears below. To review, open the file in an editor that reveals hidden Unicode characters.": "此文件包含雙向 Unicode 文本，其解釋或編譯方式可能與下面的顯示不同。要查看，請在一個能顯示隱藏的 Unicode 字符的編輯器中打開文件。",
                 "Learn more about bidirectional Unicode characters": "瞭解更多關於雙向 Unicode 字符的訊息",
                 "Show hidden characters": "顯示隱藏字符",
-                "Code view is read-only.": "程式碼視圖只讀。",
+                "Code view is read-only.": "程式碼視圖唯讀。",
                     "Switch to the editor.": "切換到編輯器。",
 
             // 程式碼視圖底部
                 "View remainder of file in raw view": "以原碼視圖查看文件剩餘部分",
 
             // 正文部分
-                // 只讀模式
-                    "Code view is read-only. ": "程式碼視圖是只讀的。",
+                // 唯讀模式
+                    "Code view is read-only. ": "程式碼視圖是唯讀的。",
                     "Switch to the editor.": "請切換至編輯器。",
                 // csv 文件
                     "Search this file": "搜尋這個文件", // csv 文件
@@ -15251,7 +15251,7 @@ I18N["zh-TW"]["repository/packages"] = { // 儲存庫 - 軟件包頁面
             "Role:": "角色:",
             "Choose role": "選擇角色",
             "Change role": "更改角色",
-            "Read": "只讀",
+            "Read": "唯讀",
             "Write": "編輯",
             "Admin": "管理",
             "Remove": "刪除",
@@ -17181,7 +17181,7 @@ I18N["zh-TW"]["repository-settings-menu"] = { // 儲存庫設置公共部分
         // >>>>>>>>>>>>>>>>>>   儲存庫設置 公共部分  <<<<<<<<<<<<<<<<<<<
             // 頂部提醒欄
             "Most repository settings are hidden for archived repositories. This repository must be unarchived to change them.": "對於存檔的儲存庫，大多數儲存庫設置都是隱藏的。 必須解除儲存庫存檔才能更改它們。",
-            "This repository has been archived by the owner. It is now read-only.": "此儲存庫已由所有者存檔。它現在是只讀的。",
+            "This repository has been archived by the owner. It is now read-only.": "此儲存庫已由所有者存檔。它現在是唯讀的。",
             "Repository settings saved.": "儲存庫設置已保存。",
 
 
@@ -17474,8 +17474,8 @@ I18N["zh-TW"]["repository/settings"] = { // 儲存庫設置 - 通常 /<user-name
                     "watcher": "追蹤者",
                     "watchers": "追蹤者",
                 "If you decide to make this repository public in the future, it will not be possible to restore these stars and watchers and this will affect its repository rankings.": "即使您決定將來公開此儲存庫，也無法恢復這些星號者和追蹤者，這將影響其儲存庫排名。",
-                "Dependency graph and Dependabot alerts will remain enabled with permission to perform read-only analysis on this repository.": "依賴項關係圖和 Dependabot 警報將保持啟用，並有權限對該儲存庫進行只讀分析。",
-                "Dependency graph and Dependabot alerts will remain enabled with permission to perform read-only analysis on this repository. Any custom Dependabot alert rules will be disabled unless GitHub Advanced Security is enabled for this repository.": "依賴項關係圖和 Dependabot 警報將繼續啟用，並允許對該儲存庫執行只讀分析。除非為該儲存庫啟用了 GitHub 高級安全功能，否則任何自定義的 Dependabot 警報規則都將被禁用。",
+                "Dependency graph and Dependabot alerts will remain enabled with permission to perform read-only analysis on this repository.": "依賴項關係圖和 Dependabot 警報將保持啟用，並有權限對該儲存庫進行唯讀分析。",
+                "Dependency graph and Dependabot alerts will remain enabled with permission to perform read-only analysis on this repository. Any custom Dependabot alert rules will be disabled unless GitHub Advanced Security is enabled for this repository.": "依賴項關係圖和 Dependabot 警報將繼續啟用，並允許對該儲存庫執行唯讀分析。除非為該儲存庫啟用了 GitHub 高級安全功能，否則任何自定義的 Dependabot 警報規則都將被禁用。",
                 "Any custom Dependabot alert rules will be disabled unless GitHub Advanced Security is enabled for this repository.": "除非為該儲存庫啟用了 GitHub 高級安全，否則任何自定義的 Dependabot 警報規則都將被禁用。",
                 "Code scanning will become unavailable.": "程式碼掃描將變得不可用。",
                 "Current forks will remain public and will be detached from this repository.": "當前的復刻將保持公開，並將從該儲存庫中分離出來。",
@@ -17523,11 +17523,11 @@ I18N["zh-TW"]["repository/settings"] = { // 儲存庫設置 - 通常 /<user-name
                 "Detaching this repository.": "分離此儲存庫…",
 
             "Archive this repository": "存檔儲存庫",
-            "Mark this repository as archived and read-only.": "將此儲存庫標記為已存檔和只讀。",
+            "Mark this repository as archived and read-only.": "將此儲存庫標記為已存檔和唯讀。",
 
             // 存檔儲存庫對話框
             "Archive repository": "存檔儲存庫",
-            "This repository will become read-only.": "該儲存庫將設置為只讀。",
+            "This repository will become read-only.": "該儲存庫將設置為唯讀。",
             "You will still be able to fork the repository and unarchive it at any time.": "您仍然可以隨時訪問復刻儲存庫並取消存檔。",
             "Unexpected bad things will happen if you don’t read this!": "如果您不閱讀此說明，將會發生意想不到的事情！",
             "All scheduled workflows will stop running.": "所有預定的工作流程將停止執行。",
@@ -17540,7 +17540,7 @@ I18N["zh-TW"]["repository/settings"] = { // 儲存庫設置 - 通常 /<user-name
             "Please type": "請輸入",
             "to confirm.": "進行確定。",
             "I understand the consequences, archive this repository": "我明白後果，依然存檔該儲存庫",
-            // "This repository has been archived by the owner. It is now read-only.": "此儲存庫已由所有者存檔。它現在是只讀的。",
+            // "This repository has been archived by the owner. It is now read-only.": "此儲存庫已由所有者存檔。它現在是唯讀的。",
 
             // 頂部提醒
             // [/Your repository \"([^ ]+)\" was successfully archived./, "您的儲存庫 “$1” 已成功存檔。"], //儲存庫存檔
@@ -17971,7 +17971,7 @@ I18N["zh-TW"]["repository/settings/branch_protection_rules"] = { // 儲存庫設
                             "Deployment environments found in this repository": "在此儲存庫中找到的部署環境",
                                 "Required": "必須",
                 "Lock branch": "鎖定分支",
-                    "Branch is read-only. Users cannot push to the branch.": "分支為只讀。用戶無法推送到該分支。",
+                    "Branch is read-only. Users cannot push to the branch.": "分支為唯讀。用戶無法推送到該分支。",
                 "Do not allow bypassing the above settings": "不允許繞過上述設置",
                     "The above settings will apply to administrators and custom roles with the \"bypass branch protections\" permission.": "上述設置將應用於具有 “繞過分支保護” 權限的管理員和自定義角色。",
                 "Restrict who can push to matching branches": "限制誰可以推送到匹配的分支", // 組織儲存庫
@@ -18665,7 +18665,7 @@ I18N["zh-TW"]["repository/settings/actions"] = { // 儲存庫設置 - 操作 /<u
                 "Read and write permissions": "讀取和寫入權限",
                     "Workflows have read and write permissions in the repository for all scopes.": "工作流程在儲存庫中對所有作用域具有讀和寫的權限。",
                 "Read repository contents and packages permissions": "讀取儲存庫的內容和軟件包的權限",
-                    "Workflows have read permissions in the repository for the contents and packages scopes only.": "工作流程在儲存庫中僅對內容和軟件包作用域具有只讀的權限。",
+                    "Workflows have read permissions in the repository for the contents and packages scopes only.": "工作流程在儲存庫中僅對內容和軟件包作用域具有唯讀的權限。",
                     "Choose whether GitHub Actions can create pull requests or submit approving pull request reviews.": "選擇 GitHub Actions 是否可以創建合併請求或提交批准合併請求審查。",
                         "Allow GitHub Actions to create and approve pull requests": "允許 GitHub Actions 創建和批准合併請求",
 
@@ -19418,7 +19418,7 @@ I18N["zh-TW"]["repository/settings/pages"] = { // 儲存庫設置頁面(含組�
             "GitHub Pages is designed to host your personal, organization, or project pages from a GitHub repository.": "GitHub Pages 旨在從 GitHub 儲存庫中託管您的個人、組織或專案頁面。",
             "Learn more about GitHub Pages": "瞭解更多關於 GitHub Pages 的訊息",
             // 存檔時 提醒
-            "This repository has been archived. The associated GitHub Pages site remains published but settings are read-only.": "該儲存庫已存檔。相關的 GitHub Pages 網站仍然發布，但設置是只讀的。",
+            "This repository has been archived. The associated GitHub Pages site remains published but settings are read-only.": "該儲存庫已存檔。相關的 GitHub Pages 網站仍然發布，但設置是唯讀的。",
 
             // 已發布時
             "Your site is live at": "您的站點在",
@@ -19542,8 +19542,8 @@ I18N["zh-TW"]["repository/settings/security_analysis"] = { // 儲存庫設置 - 
         ...I18N["zh-TW"]["repository-settings-menu"]["static"],
 
         // 高級安全 /<user-name>/<repo-name>/settings/security_analysis
-            "Advanced Security features help keep your repository secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your repository. Unarchive your repository to access additional features.": "高級安全功能有助於保護您的儲存庫安全並及時更新。啟用這些功能，即表示您授權我們對您的程式碼庫執行只讀分析。請解除儲存庫的歸檔狀態以使用更多功能。", // 存檔儲存庫
-            "Advanced Security features help keep your repository secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your repository.": "高級安全功能有助於保護您的儲存庫安全並保持更新。啟用這些功能，即表示您授權我們對您的儲存庫執行只讀分析。",
+            "Advanced Security features help keep your repository secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your repository. Unarchive your repository to access additional features.": "高級安全功能有助於保護您的儲存庫安全並及時更新。啟用這些功能，即表示您授權我們對您的程式碼庫執行唯讀分析。請解除儲存庫的歸檔狀態以使用更多功能。", // 存檔儲存庫
+            "Advanced Security features help keep your repository secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your repository.": "高級安全功能有助於保護您的儲存庫安全並保持更新。啟用這些功能，即表示您授權我們對您的儲存庫執行唯讀分析。",
 
             "Private vulnerability reporting": "私下漏洞報告",
                 "Allow your community to privately report potential security vulnerabilities to maintainers and repository owners.": "允許您的社區向維護者和儲存庫所有者私下報告潛在的安全漏洞。",
@@ -19772,7 +19772,7 @@ I18N["zh-TW"]["repository/settings/keys"] = { // 儲存庫設置 - 部署金鑰 
             "We recommend using": "我們建議使用",
             "instead for fine grained control over repositories and": "來對儲存庫進行細粒度控制並",
             "enhanced security": "增強安全性",
-            "use an SSH key to grant readonly or write access to a single repository. They are not protected by a passphrase and can be a security risk if your server is compromised. If you have a complex project or want more fine-grain control over permissions, consider using": "使用 SSH 金鑰授予對單個儲存庫的只讀或寫入訪問權限。它們不受密碼保護，如果您的伺服器受到威脅，則可能存在安全風險。如果您的專案很複雜或想要更精細地控制權限，請考慮使用",
+            "use an SSH key to grant readonly or write access to a single repository. They are not protected by a passphrase and can be a security risk if your server is compromised. If you have a complex project or want more fine-grain control over permissions, consider using": "使用 SSH 金鑰授予對單個儲存庫的唯讀或寫入訪問權限。它們不受密碼保護，如果您的伺服器受到威脅，則可能存在安全風險。如果您的專案很複雜或想要更精細地控制權限，請考慮使用",
             "instead.": "。",
             "Add deploy key": "新增部署金鑰",
             "There are no deploy keys for this repository": "此儲存庫暫無部署金鑰",
@@ -20006,7 +20006,7 @@ I18N["zh-TW"]["repository/settings/notifications"] = { // 儲存庫設置 - 郵�
             "Approved header": "批准的標題",
             "Sets the": "設置",
             "Active": "激活",
-            "header to automatically approve the message in a read-only or moderated mailing list.": "標頭以自動批准只讀或審核郵件列表中的郵件。",
+            "header to automatically approve the message in a read-only or moderated mailing list.": "標頭以自動批准唯讀或審核郵件列表中的郵件。",
             "We will send notification emails to the listed addresses when a": "我們將向所列地址發送通知郵件，當",
             "event is triggered.": "事件被觸發。",
             "Setup notifications": "設置通知",
@@ -22550,7 +22550,7 @@ I18N["zh-TW"]["login/oauth"] = { // 應用授權
             "Resources on your account": "您帳戶中的資源",
             "Act on your behalf": "代表您行事",
             "Email addresses": "電子信箱地址",
-            "(read)": "(只讀)",
+            "(read)": "(唯讀)",
             "View your email addresses": "查看您的電子信箱地址",
             "Authorizing will redirect to": "授權將重定向到",
             "Not": "不由",
@@ -22573,7 +22573,7 @@ I18N["zh-TW"]["login/oauth"] = { // 應用授權
             "Collaboration invites": "合作的邀請",
 
             "Personal user data": "個人用戶資料",
-            "Email addresses (read-only)": "電子信箱地址(只讀)",
+            "Email addresses (read-only)": "電子信箱地址(唯讀)",
             "This application will be able to read your private email addresses.": "此應用將能夠讀取您的私人電子信箱地址。",
 
             "Organization access": "組織訪問",
@@ -24040,7 +24040,7 @@ I18N["zh-TW"]["apps"] = { // GitHub 應用
                     "This applies to all current": "這適用於資源所有者擁有的所有當前",
                     "and": "和",
                     "future repositories owned by the resource owner.": "未來的儲存庫。",
-                    "Also includes public repositories (read-only).": "還包括公共儲存庫（只讀）。",
+                    "Also includes public repositories (read-only).": "還包括公共儲存庫（唯讀）。",
                 "Only select repositories": "僅選定的儲存庫",
                     "Select at least one repository.": "至少選擇一個儲存庫。",
                     "Select repositories": "選擇儲存庫",
@@ -24770,7 +24770,7 @@ I18N["zh-TW"]["orgs/settings/profile"] = { // 組織設置 - 組織資料
                     "Organization name is not available": "組織名稱不可用",
 
                 "Archive this organization": "存檔組織",
-                    "Mark this organization and all its repositories as archived and read-only.": "將此組織及其所有儲存庫標記為已存檔和只讀。",
+                    "Mark this organization and all its repositories as archived and read-only.": "將此組織及其所有儲存庫標記為已存檔和唯讀。",
                     "Please provide": "請提供",
                     "feedback": "回饋",
                     "on this feature.": "關於此功能。",
@@ -24781,7 +24781,7 @@ I18N["zh-TW"]["orgs/settings/profile"] = { // 組織設置 - 組織資料
 
                         "All repositories will be": "所有儲存庫都將被",
                         "archived": "存檔",
-                        "and be read-only.": "並設為只讀。",
+                        "and be read-only.": "並設為唯讀。",
                         "Before you archive, please consider:": "在存檔之前，請考慮：",
                             "Updating any organization settings": "更新任何組織設置",
                             "Making a note in your": "請標記在您的",
@@ -24854,7 +24854,7 @@ I18N["zh-TW"]["orgs/settings/roles"] = { // 組織設置 - 儲存庫角色
                 "You can": "您可",
                 "set the base role": "設置基礎角色",
                 "for this organization from one of these roles.": "從該組織的這些角色中設置",
-                    "Read": "只讀",
+                    "Read": "唯讀",
                         "Read and clone repositories. Open and comment on issues and pull requests.": "讀取和複製儲存庫。打開並評論問題和合併請求。",
                     "Triage": "分級",
                         "Read permissions plus manage issues and pull requests.": "讀取權限外加管理議題和合併請求的權限。",
@@ -24894,10 +24894,10 @@ I18N["zh-TW"]["orgs/settings/member_privileges"] = { // 組織設置 - 成員權
                                 "Change base permission to \"No permission\"": "將基本權限更改為 “無權限”",
                                 "You are about to change the base repository permission for this organization.": "您即將更改此組織儲存庫的基本權限。",
                                 // [/This may change the permission that the organization’s (\d+) members? has on its (\d+) repositories?./, "這可能會更改組織的 $1 個成員對其 $2 個儲存庫的權限。"],
-                        "Read": "只讀",
+                        "Read": "唯讀",
                             "Members will be able to clone and pull all repositories.": "成員將能夠複製和拉取所有儲存庫。",
                             // 對話框
-                                "Change base permission to \"Read\"": "將基本權限更改為 “只讀”",
+                                "Change base permission to \"Read\"": "將基本權限更改為 “唯讀”",
                         "Write": "可寫",
                             "Members will be able to clone, pull, and push all repositories.": "成員將能夠複製、拉取和推送所有儲存庫。",
                             // 對話框
@@ -24908,7 +24908,7 @@ I18N["zh-TW"]["orgs/settings/member_privileges"] = { // 組織設置 - 成員權
                                 "Change base permission to \"Admin\"": "將基本權限更改為 “管理員”",
                         // 頂部提醒
                             "Base repository permission removed.": "基本儲存庫權限已被刪除。",
-                            "Base repository permission updated to \"Read\".": "基本儲存庫權限已更新為 “只讀” 。",
+                            "Base repository permission updated to \"Read\".": "基本儲存庫權限已更新為 “唯讀” 。",
                             "Base repository permission updated to \"Write\".": "基本儲存庫權限已更新為 “可寫” 。",
                             "Base repository permission updated to \"Admin\".": "基本儲存庫權限已更新為 “管理員” 。",
                         "Update in progress": "正在更新中",
@@ -24950,10 +24950,10 @@ I18N["zh-TW"]["orgs/settings/member_privileges"] = { // 組織設置 - 成員權
                             "Change base permissions to \"No access\"": "將基本權限改為 “無法訪問”",
                                 "You are about to change the base projects permission for this organization.": "您將更改該組織的基本專案權限",
                                 "This won't affect any existing projects.": "這不會影響任何現有專案",
-                    // 只讀
+                    // 唯讀
                         "Members can see projects.": "成員可以查看專案",
                         // 對話框
-                            "Change base permissions to \"Read\"": "將基本權限改為 “只讀”",
+                            "Change base permissions to \"Read\"": "將基本權限改為 “唯讀”",
                     // 可寫
                         "Members can see and make changes to projects.": "成員可以查看和修改專案",
                         // 對話框
@@ -24964,7 +24964,7 @@ I18N["zh-TW"]["orgs/settings/member_privileges"] = { // 組織設置 - 成員權
                             "You are about to change the base projects permission for this organization.": "您將更改該組織的基本專案權限",
                     // 頂部提醒
                         "Base permission updated to \"None\" for projects.": "專案的基本權限已更新為 “無”。",
-                        "Base permission updated to \"Read\" for projects.": "專案的基本權限已更新為 “只讀”。",
+                        "Base permission updated to \"Read\" for projects.": "專案的基本權限已更新為 “唯讀”。",
                         "Base permission updated to \"Write\" for projects.": "專案的基本權限已更新為 “可寫”。",
                         "Base permission updated to \"Admin\" for projects.": "專案的基本權限已更新為 “管理員”。",
 
@@ -25431,7 +25431,7 @@ I18N["zh-TW"]["orgs/settings/actions"] = { // 組織設置 - 操作
                     "Read and write permissions": "讀取和寫入權限",
                         "Workflows have read and write permissions in the repository for all scopes.": "工作流程在儲存庫中對所有作用域具有讀和寫的權限。",
                     "Read repository contents and packages permissions": "讀取儲存庫的內容和軟件包的權限",
-                        "Workflows have read permissions in the repository for the contents and packages scopes only.": "工作流程在儲存庫中僅對內容和軟件包作用域具有只讀的權限。",
+                        "Workflows have read permissions in the repository for the contents and packages scopes only.": "工作流程在儲存庫中僅對內容和軟件包作用域具有唯讀的權限。",
                     "Choose whether GitHub Actions can create pull requests or submit approving pull request reviews.": "選擇 GitHub Actions 是否可以創建合併請求或提交批准合併請求審查。",
                     "Allow GitHub Actions to create and approve pull requests": "允許 GitHub Actions 創建和批准合併請求",
                         "This controls whether GitHub Actions can create pull requests or submit approving pull request reviews.": "這控制 GitHub Actions 是否可以創建合併請求或提交批准的合併請求審查。",
@@ -25636,7 +25636,7 @@ I18N["zh-TW"]["orgs/settings/security_analysis"] = { // 組織設置 - 程式碼
             // 頂部提醒
                 "Something went wrong. Please try again.": "出了些問題。請再試一次。",
 
-            "Security and analysis features help keep your repositories secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your organization's repositories.": "安全和分析功能有助於確保您的儲存庫安全和更新。通過啟用這些功能，您授予我們對您組織的儲存庫執行只讀分析的權限。",
+            "Security and analysis features help keep your repositories secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your organization's repositories.": "安全和分析功能有助於確保您的儲存庫安全和更新。通過啟用這些功能，您授予我們對您組織的儲存庫執行唯讀分析的權限。",
 
             "Disable all": "禁用全部",
             "Enable all": "啟用全部",
@@ -26217,7 +26217,7 @@ I18N["zh-TW"]["orgs/settings/personal-access-token"] = { // 組織設置 - 個�
             "Permissions": "權限",
                 "Filter by permission": "按權限篩選",
                 "Filter permissions": "篩選權限",
-                    "read": "只讀",
+                    "read": "唯讀",
                     "write": "可寫",
                     "Administration": "管理員",
                     "Attestations": "證書",
@@ -26912,7 +26912,7 @@ I18N["zh-TW"]["projects"] = { // 專案頁面(含儲存庫專案)
             "Admin": "管理員",
             "Can see, make changes to, and add new collaborators to this project.": "可以查看、更改和新增新的協作者到此專案。",
             "Can see and make changes to this project.": "可以查看和更改此專案。",
-            "Read": "只讀",
+            "Read": "唯讀",
             "Can see this project.": "可以查看此專案。",
             "Invite": "邀請",
             "Role:": "角色：",
@@ -28727,8 +28727,8 @@ I18N["zh-TW"]["spark"] = {
                     "Autofix error": "自動修復錯誤",
 
             // 程式碼區
-                "Read-only": "只讀",
-                "Cannot edit in read-only editor": "不能在只讀編輯器中編輯",
+                "Read-only": "唯讀",
+                "Cannot edit in read-only editor": "不能在唯讀編輯器中編輯",
                 "to escape the editor.": "退出編輯器",
                 "Dismiss hint": "關閉提示",
                 "Styling with Markdown is supported": "支持使用 Markdown 進行樣式設置",
@@ -28857,7 +28857,7 @@ I18N["zh-TW"]["spark"] = {
                     "Edit this row": "編輯此行",
                     "Edit value": "編輯值",
                     "Done": "完成",
-                    "Read only": "只讀",
+                    "Read only": "唯讀",
                 "Prompts": "提示詞",
                     "Add AI capabilities by asking in the Iterate panel. View and edit the prompts powering those features here.": "在 Iterate 面板中提出需求即可新增 AI 能力。你可以在這裡查看和編輯驅動這些功能的提示詞。",
 
