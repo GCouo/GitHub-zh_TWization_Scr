@@ -8237,7 +8237,7 @@ I18N["zh-TW"]["repository-public"] = { // 儲存庫 - 公共部分
             "Actions": "操作",
             "Projects": "專案",
             "Models": "模型",
-            "Security and quality": "安全和質量",
+            "Security and quality": "安全性與品質",
             "Insights": "分析",
             "Settings": "設置",
 
